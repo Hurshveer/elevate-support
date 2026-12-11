@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate — Support & Help Center</title>
+  <meta name="description" content="Official support and help center for the Elevate iOS workout, body weight, and physique progress tracking app." />
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #171c26;
+      --border: #1e293b;
+      --primary: #6e3f8c;
+      --primary-light: #9b6ec2;
+      --secondary: #10b981;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top center, rgba(110, 63, 140, 0.22), transparent 55%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(110, 63, 140, 0.2);
+      border: 1px solid rgba(155, 110, 194, 0.35);
+      color: var(--primary-light);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .email-text {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .response-note {
+      font-size: 0.85rem;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 11px 20px;
+      border-radius: 10px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--primary-light);
+      transform: translateY(-1px);
+    }
+
+    .faq-list {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details {
+      background: rgba(15, 15, 18, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--primary-light);
+      font-size: 1.2rem;
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(15, 15, 18, 0.55);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: border-color 0.15s ease;
+    }
+
+    .link-pill:hover {
+      border-color: var(--primary-light);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      color: var(--text-dim);
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">Elevate App Support</div>
+      <h1>How can we help?</h1>
+      <p class="subtitle">
+        Get support with your Elevate workouts, body weight logs, physique progress photos, and account sync.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p>
+        Have a question, found a bug, or need help with your account? Reach out directly and we'll get back to you as soon as possible.
+      </p>
+      <div class="contact-box">
+        <div>
+          <div class="email-text">hurshveer.panesar@gmail.com</div>
+          <div class="response-note">Typical response time: within 24–48 hours</div>
+        </div>
+        <a class="btn" href="mailto:hurshveer.panesar@gmail.com?subject=Elevate%20App%20Support">
+          Email Support
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I use Elevate without creating an account?</summary>
+          <p>
+            Yes. You can tap <strong>Continue without an account</strong> to log workouts, track body weight, and save progress photos locally on your device. Whenever you're ready to back up and sync across devices, go to <strong>Profile → Account → Create Free Account</strong> and your existing local data will automatically sync.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I reset my password?</summary>
+          <p>
+            On the Log In screen, tap <strong>Forgot Password?</strong> and enter your account email to receive a 6-digit recovery code. If you're already signed in, go to <strong>Profile → Account → Change Password</strong>.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I manage Camera, Photo Library, or Notification permissions?</summary>
+          <p>
+            Elevate only asks for Camera or Photo Library access when you choose to take or import a progress photo, and Notifications only when you enable progress photo reminders. You can change these permissions anytime in your iPhone's <strong>Settings → Elevate</strong>.
+          </p>
+        </details>
+
+        <details>
+          <summary>How do I permanently delete my account and data?</summary>
+          <p>
+            Open the Elevate app and go to <strong>Profile → Account → Delete Account</strong>. Confirming deletion immediately and permanently deletes your account, workouts, body weight logs, and progress photos from both your device and cloud storage. If you are using Elevate offline without an account, tap <strong>Profile → Account → Clear Local Data</strong>.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Privacy & Legal</h2>
+      <p>
+        Your fitness data and progress photos belong to you. Review our Privacy Policy to learn how your information is handled and protected.
+      </p>
+      <div class="links-row">
+        <a class="link-pill" href="https://www.termsfeed.com/live/a1efec39-9f78-4a81-aafa-73750fb64aa2" target="_blank" rel="noopener noreferrer">
+          View Privacy Policy &rarr;
+        </a>
+        <a class="link-pill" href="mailto:hurshveer.panesar@gmail.com?subject=Elevate%20Privacy%20Inquiry">
+          Privacy Inquiry
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Elevate &middot; Developed by Hurshveer Panesar</p>
+    </footer>
+  </main>
+</body>
+</html>
